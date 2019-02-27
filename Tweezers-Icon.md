@@ -2,4 +2,5 @@ This component wraps the Angular Material Icon basic component with the addition
 
 ### References
 [Material Icons](https://material.io/tools/icons/?style=baseline)
+
 [Angular Material Icon component](https://material.angular.io/components/icon/overview)
