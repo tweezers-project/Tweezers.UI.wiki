@@ -1,4 +1,4 @@
-# [Tweezers UI](Home)
+# [Tweezers.UI](Home)
 
 
 ## Modules
