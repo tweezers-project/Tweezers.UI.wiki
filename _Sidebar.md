@@ -1,5 +1,5 @@
-# Tweezers UI
-[[Home]]
+# [Tweezers UI](Home)
+
 
 ## Modules
    1. [[AppModule]]
