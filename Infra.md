@@ -1,4 +1,5 @@
 ## Summary
 This module contains all infrastructure components for other modules.
 
-## (Base Component)
+[[Base Component]]
+[[TweezersIcon]]
