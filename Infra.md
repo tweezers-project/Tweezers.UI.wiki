@@ -2,7 +2,7 @@
 This module contains all infrastructure components for other modules.
 
 
-### References
+### Infra Components
 [[Base Component]]
 
 [[TweezersIcon]]
