@@ -1,1 +1,4 @@
-This module will co
+## Summary
+This module contains all infrastructure components for other modules.
+
+## (Base Component)
