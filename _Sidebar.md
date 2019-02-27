@@ -1,4 +1,6 @@
 # Tweezers UI
+[[Home]]
+
 ## Modules
    1. [[AppModule]]
    2. [[Routing]]
