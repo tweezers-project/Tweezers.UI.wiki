@@ -9,7 +9,7 @@
 6. [[SingleItem]]
 7. [[Infra]]
 8. [[PageNotFound]]
-## Single Item components
+## Single Item Components
 1. [[TextBox]]
 2. [[Dropdown]]
 3. [[Slider]]
