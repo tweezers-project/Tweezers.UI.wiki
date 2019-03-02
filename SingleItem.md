@@ -6,4 +6,3 @@ Each field can be:
 1. TextBox
 2. Dropdown
 3. Switch (boolean)
-4. Checkbox
