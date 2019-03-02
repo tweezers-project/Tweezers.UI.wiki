@@ -12,7 +12,7 @@
 ## Single Item components
 1. [[TextBox]]
 2. [[Dropdown]]
-3. [[Slider]] (boolean)
+3. [[Slider]]
 ## Interfaces
 1. [[ClassBaseMetadata]]
 2. [[ClassMetadata]]
