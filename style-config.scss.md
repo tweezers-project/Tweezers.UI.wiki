@@ -1,7 +1,7 @@
 ## Summary
 
 This file is responsible of the colors in the application. We use two palettes for primary and secondary colors.
-Each palette can be selected from the Angular Material default palettes and can be created using the following template:
+Each palette can be selected from the Angular Material default palettes or can be created using the following template:
 
 ```scss
 $unicorn-palette: (
